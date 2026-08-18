@@ -1,0 +1,976 @@
+{
+  "restaurant": {
+    "name": "Döner Boss",
+    "logo": "assets/images/logo.svg",
+    "status": "open",
+    "hoursNote": {
+      "de": "Heute geöffnet bis 23:00",
+      "en": "Open today until 11:00 PM",
+      "fr": "Ouvert aujourd'hui jusqu'à 23h00",
+      "it": "Aperto oggi fino alle 23:00",
+      "tr": "Bugün 23:00'e kadar açık"
+    },
+    "languages": [
+      "de",
+      "en",
+      "fr",
+      "it",
+      "tr"
+    ],
+    "defaultLanguage": "de",
+    "currency": "EUR",
+    "address": "Hauptstraße 42, 10115 Berlin",
+    "phone": "+49 30 1234 5678",
+    "openingHours": {
+      "de": "Mo–So: 11:00 – 23:00",
+      "en": "Mon–Sun: 11:00 AM – 11:00 PM",
+      "fr": "Lun–Dim : 11h00 – 23h00",
+      "it": "Lun–Dom: 11:00 – 23:00",
+      "tr": "Pzt–Paz: 11:00 – 23:00"
+    },
+    "social": {
+      "instagram": "https://instagram.com/donerboss",
+      "facebook": "https://facebook.com/donerboss",
+      "whatsapp": "https://wa.me/493012345678"
+    }
+  },
+  "slides": [
+    {
+      "image": "assets/images/restaurant-01.svg",
+      "alt": "Döner Boss Restaurant"
+    },
+    {
+      "image": "assets/images/restaurant-02.svg",
+      "alt": "Döner Boss Interieur"
+    },
+    {
+      "image": "assets/images/restaurant-03.svg",
+      "alt": "Frisch zubereitetes Essen"
+    },
+    {
+      "image": "assets/images/restaurant-04.svg",
+      "alt": "Unser Team"
+    }
+  ],
+  "categories": [
+    {
+      "id": "doner",
+      "icon": "assets/icons/doner.png",
+      "name": {
+        "de": "Döner",
+        "en": "Döner",
+        "fr": "Döner",
+        "it": "Döner",
+        "tr": "Döner"
+      }
+    },
+    {
+      "id": "durum",
+      "icon": "assets/icons/durum.png",
+      "name": {
+        "de": "Dürüm",
+        "en": "Dürüm Wraps",
+        "fr": "Dürüm",
+        "it": "Dürüm",
+        "tr": "Dürüm"
+      }
+    },
+    {
+      "id": "teller",
+      "icon": "assets/icons/teller.png",
+      "name": {
+        "de": "Teller",
+        "en": "Plates",
+        "fr": "Assiettes",
+        "it": "Piatti",
+        "tr": "Tabaklar"
+      }
+    },
+    {
+      "id": "burger",
+      "icon": "assets/icons/burger.png",
+      "name": {
+        "de": "Burger",
+        "en": "Burgers",
+        "fr": "Burgers",
+        "it": "Burger",
+        "tr": "Burger"
+      }
+    },
+    {
+      "id": "extras",
+      "icon": "assets/icons/extras.png",
+      "name": {
+        "de": "Extras",
+        "en": "Extras",
+        "fr": "Extras",
+        "it": "Extra",
+        "tr": "Ekstralar"
+      }
+    },
+    {
+      "id": "drinks",
+      "icon": "assets/icons/drinks.png",
+      "name": {
+        "de": "Getränke",
+        "en": "Drinks",
+        "fr": "Boissons",
+        "it": "Bevande",
+        "tr": "İçecekler"
+      }
+    },
+    {
+      "id": "desserts",
+      "icon": "assets/icons/desserts.png",
+      "name": {
+        "de": "Desserts",
+        "en": "Desserts",
+        "fr": "Desserts",
+        "it": "Dolci",
+        "tr": "Tatlılar"
+      }
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "category": "doner",
+      "image": "assets/images/doner-brot.svg",
+      "price": 7.5,
+      "popular": true,
+      "name": {
+        "de": "Döner im Brot",
+        "en": "Döner Sandwich",
+        "fr": "Döner dans du pain",
+        "it": "Döner nel pane",
+        "tr": "Ekmek Arası Döner"
+      },
+      "description": {
+        "de": "Saftiges Kalbfleisch, Salat, Zwiebeln, Tomaten und Haussauce im warmen Fladenbrot.",
+        "en": "Juicy veal, lettuce, onions, tomatoes and house sauce in warm flatbread.",
+        "fr": "Veau juteux, salade, oignons, tomates et sauce maison dans du pain plat chaud.",
+        "it": "Vitello succoso, lattuga, cipolle, pomodori e salsa della casa in pane piatto caldo.",
+        "tr": "Sıcak pide ekmeğinde sulu dana eti, marul, soğan, domates ve ev yapımı sos."
+      },
+      "ingredients": {
+        "de": "Kalbfleisch, Fladenbrot, Salat, Zwiebeln, Tomaten, Haussoße",
+        "en": "Veal, flatbread, lettuce, onions, tomatoes, house sauce",
+        "fr": "Veau, pain plat, salade, oignons, tomates, sauce maison",
+        "it": "Vitello, pane piatto, lattuga, cipolle, pomodori, salsa della casa",
+        "tr": "Dana eti, pide, marul, soğan, domates, ev sosu"
+      },
+      "allergens": {
+        "de": "Gluten, Sesam, Milch",
+        "en": "Gluten, sesame, milk",
+        "fr": "Gluten, sésame, lait",
+        "it": "Glutine, sesamo, latte",
+        "tr": "Gluten, susam, süt"
+      }
+    },
+    {
+      "id": 2,
+      "category": "doner",
+      "image": "assets/images/doner-durum.svg",
+      "price": 8.0,
+      "popular": false,
+      "name": {
+        "de": "Döner Dürüm",
+        "en": "Döner Dürüm Wrap",
+        "fr": "Dürüm Döner",
+        "it": "Dürüm Döner",
+        "tr": "Döner Dürüm"
+      },
+      "description": {
+        "de": "Zartes Kalbfleisch im weichen Dürümfladen, mit frischem Gemüse und Sauce.",
+        "en": "Tender veal wrapped in soft flatbread, with fresh vegetables and sauce.",
+        "fr": "Veau tendre enroulé dans une galette moelleuse, avec légumes frais et sauce.",
+        "it": "Vitello tenero avvolto in una piadina morbida, con verdure fresche e salsa.",
+        "tr": "Yumuşak dürüm ekmeğinde yumuşacık dana eti, taze sebzeler ve sos."
+      },
+      "ingredients": {
+        "de": "Kalbfleisch, Dürümfladen, Gemüse, Sauce",
+        "en": "Veal, flatbread wrap, vegetables, sauce",
+        "fr": "Veau, galette, légumes, sauce",
+        "it": "Vitello, piadina, verdure, salsa",
+        "tr": "Dana eti, dürüm ekmeği, sebze, sos"
+      },
+      "allergens": {
+        "de": "Gluten, Milch",
+        "en": "Gluten, milk",
+        "fr": "Gluten, lait",
+        "it": "Glutine, latte",
+        "tr": "Gluten, süt"
+      }
+    },
+    {
+      "id": 3,
+      "category": "doner",
+      "image": "assets/images/doner-teller.svg",
+      "price": 11.5,
+      "popular": true,
+      "name": {
+        "de": "Döner Teller",
+        "en": "Döner Plate",
+        "fr": "Assiette Döner",
+        "it": "Piatto Döner",
+        "tr": "Döner Tabak"
+      },
+      "description": {
+        "de": "Kalbfleisch mit Reis oder Pommes, Salat und Sauce nach Wahl.",
+        "en": "Veal served with rice or fries, salad and sauce of your choice.",
+        "fr": "Veau servi avec riz ou frites, salade et sauce au choix.",
+        "it": "Vitello servito con riso o patatine, insalata e salsa a scelta.",
+        "tr": "Pilav veya patates kızartması, salata ve dilediğiniz sos ile dana eti."
+      },
+      "ingredients": {
+        "de": "Kalbfleisch, Reis/Pommes, Salat, Sauce",
+        "en": "Veal, rice/fries, salad, sauce",
+        "fr": "Veau, riz/frites, salade, sauce",
+        "it": "Vitello, riso/patatine, insalata, salsa",
+        "tr": "Dana eti, pilav/patates, salata, sos"
+      },
+      "allergens": {
+        "de": "Milch",
+        "en": "Milk",
+        "fr": "Lait",
+        "it": "Latte",
+        "tr": "Süt"
+      }
+    },
+    {
+      "id": 4,
+      "category": "durum",
+      "image": "assets/images/durum-classic.svg",
+      "price": 8.0,
+      "popular": false,
+      "name": {
+        "de": "Dürüm Classic",
+        "en": "Dürüm Classic",
+        "fr": "Dürüm Classique",
+        "it": "Dürüm Classico",
+        "tr": "Klasik Dürüm"
+      },
+      "description": {
+        "de": "Klassischer Dürüm mit Hähnchen, Salat und milder Sauce.",
+        "en": "Classic dürüm wrap with chicken, salad and mild sauce.",
+        "fr": "Dürüm classique au poulet, salade et sauce douce.",
+        "it": "Dürüm classico con pollo, insalata e salsa delicata.",
+        "tr": "Tavuk, salata ve hafif soslu klasik dürüm."
+      },
+      "ingredients": {
+        "de": "Hähnchen, Fladenbrot, Salat, Sauce",
+        "en": "Chicken, flatbread, salad, sauce",
+        "fr": "Poulet, pain plat, salade, sauce",
+        "it": "Pollo, pane piatto, insalata, salsa",
+        "tr": "Tavuk, pide, salata, sos"
+      },
+      "allergens": {
+        "de": "Gluten",
+        "en": "Gluten",
+        "fr": "Gluten",
+        "it": "Glutine",
+        "tr": "Gluten"
+      }
+    },
+    {
+      "id": 5,
+      "category": "durum",
+      "image": "assets/images/durum-cheese.svg",
+      "price": 9.0,
+      "popular": true,
+      "name": {
+        "de": "Dürüm Cheese",
+        "en": "Dürüm Cheese",
+        "fr": "Dürüm au fromage",
+        "it": "Dürüm al formaggio",
+        "tr": "Kaşarlı Dürüm"
+      },
+      "description": {
+        "de": "Dürüm mit geschmolzenem Käse, Kalbfleisch und Haussoße.",
+        "en": "Dürüm wrap with melted cheese, veal and house sauce.",
+        "fr": "Dürüm au fromage fondu, veau et sauce maison.",
+        "it": "Dürüm con formaggio fuso, vitello e salsa della casa.",
+        "tr": "Eritilmiş kaşar, dana eti ve ev sosuyla dürüm."
+      },
+      "ingredients": {
+        "de": "Kalbfleisch, Käse, Fladenbrot, Sauce",
+        "en": "Veal, cheese, flatbread, sauce",
+        "fr": "Veau, fromage, pain plat, sauce",
+        "it": "Vitello, formaggio, pane piatto, salsa",
+        "tr": "Dana eti, kaşar, pide, sos"
+      },
+      "allergens": {
+        "de": "Gluten, Milch",
+        "en": "Gluten, milk",
+        "fr": "Gluten, lait",
+        "it": "Glutine, latte",
+        "tr": "Gluten, süt"
+      }
+    },
+    {
+      "id": 6,
+      "category": "durum",
+      "image": "assets/images/durum-vegetarian.svg",
+      "price": 7.5,
+      "popular": false,
+      "name": {
+        "de": "Dürüm Vegetarisch",
+        "en": "Dürüm Vegetarian",
+        "fr": "Dürüm Végétarien",
+        "it": "Dürüm Vegetariano",
+        "tr": "Vejetaryen Dürüm"
+      },
+      "description": {
+        "de": "Gegrilltes Gemüse, Feta und frische Kräuter im Dürümfladen.",
+        "en": "Grilled vegetables, feta and fresh herbs in a soft flatbread.",
+        "fr": "Légumes grillés, feta et herbes fraîches dans une galette moelleuse.",
+        "it": "Verdure grigliate, feta ed erbe fresche in una piadina morbida.",
+        "tr": "Izgara sebze, beyaz peynir ve taze otlarla dürüm."
+      },
+      "ingredients": {
+        "de": "Gemüse, Feta, Kräuter, Fladenbrot",
+        "en": "Vegetables, feta, herbs, flatbread",
+        "fr": "Légumes, feta, herbes, pain plat",
+        "it": "Verdure, feta, erbe, pane piatto",
+        "tr": "Sebze, beyaz peynir, ot, pide"
+      },
+      "allergens": {
+        "de": "Gluten, Milch",
+        "en": "Gluten, milk",
+        "fr": "Gluten, lait",
+        "it": "Glutine, latte",
+        "tr": "Gluten, süt"
+      }
+    },
+    {
+      "id": 7,
+      "category": "teller",
+      "image": "assets/images/teller-doner.svg",
+      "price": 12.0,
+      "popular": true,
+      "name": {
+        "de": "Döner Teller Deluxe",
+        "en": "Döner Plate Deluxe",
+        "fr": "Assiette Döner Deluxe",
+        "it": "Piatto Döner Deluxe",
+        "tr": "Döner Tabak Deluxe"
+      },
+      "description": {
+        "de": "Großzügige Portion Kalbfleisch, Reis, gegrilltes Gemüse und Salat.",
+        "en": "A generous portion of veal, rice, grilled vegetables and salad.",
+        "fr": "Une généreuse portion de veau, riz, légumes grillés et salade.",
+        "it": "Una generosa porzione di vitello, riso, verdure grigliate e insalata.",
+        "tr": "Bol dana eti, pilav, ızgara sebze ve salata."
+      },
+      "ingredients": {
+        "de": "Kalbfleisch, Reis, Gemüse, Salat",
+        "en": "Veal, rice, vegetables, salad",
+        "fr": "Veau, riz, légumes, salade",
+        "it": "Vitello, riso, verdure, insalata",
+        "tr": "Dana eti, pilav, sebze, salata"
+      },
+      "allergens": {
+        "de": "-",
+        "en": "-",
+        "fr": "-",
+        "it": "-",
+        "tr": "-"
+      }
+    },
+    {
+      "id": 8,
+      "category": "teller",
+      "image": "assets/images/teller-mixed.svg",
+      "price": 13.5,
+      "popular": false,
+      "name": {
+        "de": "Gemischter Grillteller",
+        "en": "Mixed Grill Plate",
+        "fr": "Assiette Grill Mixte",
+        "it": "Piatto Grigliata Mista",
+        "tr": "Karışık Izgara Tabak"
+      },
+      "description": {
+        "de": "Kalbfleisch, Hähnchen und Köfte mit Reis, Salat und Grillgemüse.",
+        "en": "Veal, chicken and köfte with rice, salad and grilled vegetables.",
+        "fr": "Veau, poulet et köfte avec riz, salade et légumes grillés.",
+        "it": "Vitello, pollo e köfte con riso, insalata e verdure grigliate.",
+        "tr": "Pilav, salata ve ızgara sebzeyle dana, tavuk ve köfte."
+      },
+      "ingredients": {
+        "de": "Kalbfleisch, Hähnchen, Köfte, Reis, Gemüse",
+        "en": "Veal, chicken, köfte, rice, vegetables",
+        "fr": "Veau, poulet, köfte, riz, légumes",
+        "it": "Vitello, pollo, köfte, riso, verdure",
+        "tr": "Dana, tavuk, köfte, pilav, sebze"
+      },
+      "allergens": {
+        "de": "-",
+        "en": "-",
+        "fr": "-",
+        "it": "-",
+        "tr": "-"
+      }
+    },
+    {
+      "id": 9,
+      "category": "teller",
+      "image": "assets/images/teller-adana.svg",
+      "price": 12.5,
+      "popular": false,
+      "name": {
+        "de": "Adana Kebap Teller",
+        "en": "Adana Kebab Plate",
+        "fr": "Assiette Adana Kebab",
+        "it": "Piatto Adana Kebab",
+        "tr": "Adana Kebap Tabak"
+      },
+      "description": {
+        "de": "Würzige Hackfleischspieße mit Reis, gegrillter Paprika und Ayran.",
+        "en": "Spicy minced meat skewers with rice, grilled peppers and ayran.",
+        "fr": "Brochettes de viande hachée épicée avec riz, poivrons grillés et ayran.",
+        "it": "Spiedini di carne macinata piccante con riso, peperoni grigliati e ayran.",
+        "tr": "Pilav, ızgara biber ve ayranla acılı kıyma şiş."
+      },
+      "ingredients": {
+        "de": "Hackfleisch, Gewürze, Reis, Paprika",
+        "en": "Minced meat, spices, rice, peppers",
+        "fr": "Viande hachée, épices, riz, poivrons",
+        "it": "Carne macinata, spezie, riso, peperoni",
+        "tr": "Kıyma, baharat, pilav, biber"
+      },
+      "allergens": {
+        "de": "Milch",
+        "en": "Milk",
+        "fr": "Lait",
+        "it": "Latte",
+        "tr": "Süt"
+      }
+    },
+    {
+      "id": 10,
+      "category": "burger",
+      "image": "assets/images/burger-classic.svg",
+      "price": 8.5,
+      "popular": true,
+      "name": {
+        "de": "Classic Burger",
+        "en": "Classic Burger",
+        "fr": "Burger Classique",
+        "it": "Burger Classico",
+        "tr": "Klasik Burger"
+      },
+      "description": {
+        "de": "Rindfleisch-Patty, Salat, Tomate, Zwiebeln und Haussoße im Brioche-Brötchen.",
+        "en": "Beef patty, lettuce, tomato, onions and house sauce in a brioche bun.",
+        "fr": "Steak de bœuf, salade, tomate, oignons et sauce maison dans un pain brioché.",
+        "it": "Polpetta di manzo, lattuga, pomodoro, cipolle e salsa della casa in un panino brioche.",
+        "tr": "Brioche ekmekte dana köfte, marul, domates, soğan ve ev sosu."
+      },
+      "ingredients": {
+        "de": "Rindfleisch, Brioche, Salat, Tomate, Zwiebeln",
+        "en": "Beef, brioche bun, lettuce, tomato, onions",
+        "fr": "Bœuf, pain brioché, salade, tomate, oignons",
+        "it": "Manzo, panino brioche, lattuga, pomodoro, cipolle",
+        "tr": "Dana eti, brioche, marul, domates, soğan"
+      },
+      "allergens": {
+        "de": "Gluten, Ei, Milch",
+        "en": "Gluten, egg, milk",
+        "fr": "Gluten, œuf, lait",
+        "it": "Glutine, uovo, latte",
+        "tr": "Gluten, yumurta, süt"
+      }
+    },
+    {
+      "id": 11,
+      "category": "burger",
+      "image": "assets/images/burger-cheese.svg",
+      "price": 9.5,
+      "popular": false,
+      "name": {
+        "de": "Cheese Burger",
+        "en": "Cheese Burger",
+        "fr": "Cheeseburger",
+        "it": "Cheeseburger",
+        "tr": "Kaşarlı Burger"
+      },
+      "description": {
+        "de": "Doppelter Cheddar, Rindfleisch-Patty und Röstzwiebeln im Brioche-Brötchen.",
+        "en": "Double cheddar, beef patty and crispy onions in a brioche bun.",
+        "fr": "Double cheddar, steak de bœuf et oignons croustillants dans un pain brioché.",
+        "it": "Doppio cheddar, polpetta di manzo e cipolle croccanti in un panino brioche.",
+        "tr": "Brioche ekmekte çift kaşar, dana köfte ve kızarmış soğan."
+      },
+      "ingredients": {
+        "de": "Rindfleisch, Cheddar, Brioche, Röstzwiebeln",
+        "en": "Beef, cheddar, brioche bun, crispy onions",
+        "fr": "Bœuf, cheddar, pain brioché, oignons croustillants",
+        "it": "Manzo, cheddar, panino brioche, cipolle croccanti",
+        "tr": "Dana eti, kaşar, brioche, kızarmış soğan"
+      },
+      "allergens": {
+        "de": "Gluten, Ei, Milch",
+        "en": "Gluten, egg, milk",
+        "fr": "Gluten, œuf, lait",
+        "it": "Glutine, uovo, latte",
+        "tr": "Gluten, yumurta, süt"
+      }
+    },
+    {
+      "id": 12,
+      "category": "burger",
+      "image": "assets/images/burger-chicken.svg",
+      "price": 9.0,
+      "popular": false,
+      "name": {
+        "de": "Chicken Burger",
+        "en": "Chicken Burger",
+        "fr": "Burger Poulet",
+        "it": "Burger di Pollo",
+        "tr": "Tavuk Burger"
+      },
+      "description": {
+        "de": "Knusprige Hähnchenbrust, Krautsalat und milde Sauce im Brötchen.",
+        "en": "Crispy chicken breast, slaw and mild sauce in a soft bun.",
+        "fr": "Poitrine de poulet croustillante, salade de chou et sauce douce dans un pain moelleux.",
+        "it": "Petto di pollo croccante, insalata di cavolo e salsa delicata in un panino morbido.",
+        "tr": "Yumuşak ekmekte çıtır tavuk göğsü, lahana salatası ve hafif sos."
+      },
+      "ingredients": {
+        "de": "Hähnchenbrust, Brötchen, Krautsalat, Sauce",
+        "en": "Chicken breast, bun, slaw, sauce",
+        "fr": "Poitrine de poulet, pain, salade de chou, sauce",
+        "it": "Petto di pollo, panino, insalata di cavolo, salsa",
+        "tr": "Tavuk göğsü, ekmek, lahana salatası, sos"
+      },
+      "allergens": {
+        "de": "Gluten, Ei",
+        "en": "Gluten, egg",
+        "fr": "Gluten, œuf",
+        "it": "Glutine, uovo",
+        "tr": "Gluten, yumurta"
+      }
+    },
+    {
+      "id": 13,
+      "category": "extras",
+      "image": "assets/images/extras-fries.svg",
+      "price": 3.5,
+      "popular": true,
+      "name": {
+        "de": "Pommes Frites",
+        "en": "French Fries",
+        "fr": "Frites",
+        "it": "Patatine Fritte",
+        "tr": "Patates Kızartması"
+      },
+      "description": {
+        "de": "Knusprig frittierte Kartoffeln, leicht gesalzen.",
+        "en": "Crispy fried potatoes, lightly salted.",
+        "fr": "Pommes de terre frites croustillantes, légèrement salées.",
+        "it": "Patate fritte croccanti, leggermente salate.",
+        "tr": "Çıtır kızarmış patates, hafif tuzlu."
+      },
+      "ingredients": {
+        "de": "Kartoffeln, Sonnenblumenöl, Salz",
+        "en": "Potatoes, sunflower oil, salt",
+        "fr": "Pommes de terre, huile de tournesol, sel",
+        "it": "Patate, olio di girasole, sale",
+        "tr": "Patates, ayçiçek yağı, tuz"
+      },
+      "allergens": {
+        "de": "-",
+        "en": "-",
+        "fr": "-",
+        "it": "-",
+        "tr": "-"
+      }
+    },
+    {
+      "id": 14,
+      "category": "extras",
+      "image": "assets/images/extras-rice.svg",
+      "price": 3.0,
+      "popular": false,
+      "name": {
+        "de": "Reis",
+        "en": "Rice",
+        "fr": "Riz",
+        "it": "Riso",
+        "tr": "Pilav"
+      },
+      "description": {
+        "de": "Türkischer Reis mit feiner Butternote.",
+        "en": "Turkish-style rice with a light buttery note.",
+        "fr": "Riz à la turque avec une légère note beurrée.",
+        "it": "Riso alla turca con una leggera nota burrosa.",
+        "tr": "Hafif tereyağlı Türk usulü pilav."
+      },
+      "ingredients": {
+        "de": "Reis, Butter, Salz",
+        "en": "Rice, butter, salt",
+        "fr": "Riz, beurre, sel",
+        "it": "Riso, burro, sale",
+        "tr": "Pirinç, tereyağı, tuz"
+      },
+      "allergens": {
+        "de": "Milch",
+        "en": "Milk",
+        "fr": "Lait",
+        "it": "Latte",
+        "tr": "Süt"
+      }
+    },
+    {
+      "id": 15,
+      "category": "extras",
+      "image": "assets/images/extras-salad.svg",
+      "price": 3.5,
+      "popular": false,
+      "name": {
+        "de": "Hirtensalat",
+        "en": "Shepherd's Salad",
+        "fr": "Salade du Berger",
+        "it": "Insalata del Pastore",
+        "tr": "Çoban Salata"
+      },
+      "description": {
+        "de": "Frische Gurken, Tomaten, Zwiebeln und Petersilie mit Olivenöl.",
+        "en": "Fresh cucumber, tomato, onion and parsley with olive oil.",
+        "fr": "Concombre frais, tomate, oignon et persil à l'huile d'olive.",
+        "it": "Cetriolo fresco, pomodoro, cipolla e prezzemolo con olio d'oliva.",
+        "tr": "Zeytinyağlı taze salatalık, domates, soğan ve maydanoz."
+      },
+      "ingredients": {
+        "de": "Gurke, Tomate, Zwiebel, Petersilie, Olivenöl",
+        "en": "Cucumber, tomato, onion, parsley, olive oil",
+        "fr": "Concombre, tomate, oignon, persil, huile d'olive",
+        "it": "Cetriolo, pomodoro, cipolla, prezzemolo, olio d'oliva",
+        "tr": "Salatalık, domates, soğan, maydanoz, zeytinyağı"
+      },
+      "allergens": {
+        "de": "-",
+        "en": "-",
+        "fr": "-",
+        "it": "-",
+        "tr": "-"
+      }
+    },
+    {
+      "id": 16,
+      "category": "extras",
+      "image": "assets/images/extras-sauce.svg",
+      "price": 1.0,
+      "popular": false,
+      "name": {
+        "de": "Extra Sauce",
+        "en": "Extra Sauce",
+        "fr": "Sauce Supplémentaire",
+        "it": "Salsa Extra",
+        "tr": "Ekstra Sos"
+      },
+      "description": {
+        "de": "Wähle zwischen Knoblauch-, Scharf- oder Kräutersauce.",
+        "en": "Choose between garlic, spicy or herb sauce.",
+        "fr": "Choisissez entre sauce à l'ail, piquante ou aux herbes.",
+        "it": "Scegli tra salsa all'aglio, piccante o alle erbe.",
+        "tr": "Sarımsak, acı veya otlu sos arasından seçin."
+      },
+      "ingredients": {
+        "de": "Joghurt, Knoblauch/Gewürze",
+        "en": "Yogurt, garlic/spices",
+        "fr": "Yaourt, ail/épices",
+        "it": "Yogurt, aglio/spezie",
+        "tr": "Yoğurt, sarımsak/baharat"
+      },
+      "allergens": {
+        "de": "Milch",
+        "en": "Milk",
+        "fr": "Lait",
+        "it": "Latte",
+        "tr": "Süt"
+      }
+    },
+    {
+      "id": 17,
+      "category": "drinks",
+      "image": "assets/images/drinks-cola.svg",
+      "price": 2.5,
+      "popular": true,
+      "name": {
+        "de": "Coca-Cola",
+        "en": "Coca-Cola",
+        "fr": "Coca-Cola",
+        "it": "Coca-Cola",
+        "tr": "Coca-Cola"
+      },
+      "description": {
+        "de": "0,33l Dose",
+        "en": "0.33l can",
+        "fr": "Canette 0,33l",
+        "it": "Lattina 0,33l",
+        "tr": "0,33l kutu"
+      },
+      "ingredients": {
+        "de": "Kohlensäurehaltiges Erfrischungsgetränk",
+        "en": "Carbonated soft drink",
+        "fr": "Boisson gazeuse",
+        "it": "Bevanda gassata",
+        "tr": "Gazlı içecek"
+      },
+      "allergens": {
+        "de": "-",
+        "en": "-",
+        "fr": "-",
+        "it": "-",
+        "tr": "-"
+      }
+    },
+    {
+      "id": 18,
+      "category": "drinks",
+      "image": "assets/images/drinks-fanta.svg",
+      "price": 2.5,
+      "popular": false,
+      "name": {
+        "de": "Fanta",
+        "en": "Fanta",
+        "fr": "Fanta",
+        "it": "Fanta",
+        "tr": "Fanta"
+      },
+      "description": {
+        "de": "0,33l Dose",
+        "en": "0.33l can",
+        "fr": "Canette 0,33l",
+        "it": "Lattina 0,33l",
+        "tr": "0,33l kutu"
+      },
+      "ingredients": {
+        "de": "Kohlensäurehaltiges Erfrischungsgetränk",
+        "en": "Carbonated soft drink",
+        "fr": "Boisson gazeuse",
+        "it": "Bevanda gassata",
+        "tr": "Gazlı içecek"
+      },
+      "allergens": {
+        "de": "-",
+        "en": "-",
+        "fr": "-",
+        "it": "-",
+        "tr": "-"
+      }
+    },
+    {
+      "id": 19,
+      "category": "drinks",
+      "image": "assets/images/drinks-sprite.svg",
+      "price": 2.5,
+      "popular": false,
+      "name": {
+        "de": "Sprite",
+        "en": "Sprite",
+        "fr": "Sprite",
+        "it": "Sprite",
+        "tr": "Sprite"
+      },
+      "description": {
+        "de": "0,33l Dose",
+        "en": "0.33l can",
+        "fr": "Canette 0,33l",
+        "it": "Lattina 0,33l",
+        "tr": "0,33l kutu"
+      },
+      "ingredients": {
+        "de": "Kohlensäurehaltiges Erfrischungsgetränk",
+        "en": "Carbonated soft drink",
+        "fr": "Boisson gazeuse",
+        "it": "Bevanda gassata",
+        "tr": "Gazlı içecek"
+      },
+      "allergens": {
+        "de": "-",
+        "en": "-",
+        "fr": "-",
+        "it": "-",
+        "tr": "-"
+      }
+    },
+    {
+      "id": 20,
+      "category": "drinks",
+      "image": "assets/images/drinks-ayran.svg",
+      "price": 2.0,
+      "popular": true,
+      "name": {
+        "de": "Ayran",
+        "en": "Ayran",
+        "fr": "Ayran",
+        "it": "Ayran",
+        "tr": "Ayran"
+      },
+      "description": {
+        "de": "Hausgemacht, 0,25l",
+        "en": "Homemade, 0.25l",
+        "fr": "Fait maison, 0,25l",
+        "it": "Fatto in casa, 0,25l",
+        "tr": "Ev yapımı, 0,25l"
+      },
+      "ingredients": {
+        "de": "Joghurt, Wasser, Salz",
+        "en": "Yogurt, water, salt",
+        "fr": "Yaourt, eau, sel",
+        "it": "Yogurt, acqua, sale",
+        "tr": "Yoğurt, su, tuz"
+      },
+      "allergens": {
+        "de": "Milch",
+        "en": "Milk",
+        "fr": "Lait",
+        "it": "Latte",
+        "tr": "Süt"
+      }
+    },
+    {
+      "id": 21,
+      "category": "drinks",
+      "image": "assets/images/drinks-water.svg",
+      "price": 1.8,
+      "popular": false,
+      "name": {
+        "de": "Wasser",
+        "en": "Water",
+        "fr": "Eau",
+        "it": "Acqua",
+        "tr": "Su"
+      },
+      "description": {
+        "de": "Still oder mit Kohlensäure, 0,5l",
+        "en": "Still or sparkling, 0.5l",
+        "fr": "Plate ou gazeuse, 0,5l",
+        "it": "Naturale o frizzante, 0,5l",
+        "tr": "Sade veya gazlı, 0,5l"
+      },
+      "ingredients": {
+        "de": "Mineralwasser",
+        "en": "Mineral water",
+        "fr": "Eau minérale",
+        "it": "Acqua minerale",
+        "tr": "Maden suyu"
+      },
+      "allergens": {
+        "de": "-",
+        "en": "-",
+        "fr": "-",
+        "it": "-",
+        "tr": "-"
+      }
+    },
+    {
+      "id": 22,
+      "category": "desserts",
+      "image": "assets/images/dessert-baklava.svg",
+      "price": 4.5,
+      "popular": true,
+      "name": {
+        "de": "Baklava",
+        "en": "Baklava",
+        "fr": "Baklava",
+        "it": "Baklava",
+        "tr": "Baklava"
+      },
+      "description": {
+        "de": "Hauchdünner Blätterteig mit Pistazien und Honigsirup.",
+        "en": "Paper-thin filo pastry with pistachios and honey syrup.",
+        "fr": "Pâte filo fine avec pistaches et sirop de miel.",
+        "it": "Pasta fillo sottilissima con pistacchi e sciroppo di miele.",
+        "tr": "İnce yufka, fıstık ve bal şerbetiyle baklava."
+      },
+      "ingredients": {
+        "de": "Blätterteig, Pistazien, Honig, Butter",
+        "en": "Filo pastry, pistachios, honey, butter",
+        "fr": "Pâte filo, pistaches, miel, beurre",
+        "it": "Pasta fillo, pistacchi, miele, burro",
+        "tr": "Yufka, fıstık, bal, tereyağı"
+      },
+      "allergens": {
+        "de": "Gluten, Nüsse, Milch",
+        "en": "Gluten, nuts, milk",
+        "fr": "Gluten, fruits à coque, lait",
+        "it": "Glutine, frutta a guscio, latte",
+        "tr": "Gluten, kuruyemiş, süt"
+      }
+    },
+    {
+      "id": 23,
+      "category": "desserts",
+      "image": "assets/images/dessert-kunefe.svg",
+      "price": 5.5,
+      "popular": false,
+      "name": {
+        "de": "Künefe",
+        "en": "Künefe",
+        "fr": "Künefe",
+        "it": "Künefe",
+        "tr": "Künefe"
+      },
+      "description": {
+        "de": "Warmer Käse-Nachtisch mit knusprigem Teig und Sirup.",
+        "en": "Warm cheese dessert with crispy pastry and syrup.",
+        "fr": "Dessert au fromage chaud avec pâte croustillante et sirop.",
+        "it": "Dolce al formaggio caldo con pasta croccante e sciroppo.",
+        "tr": "Çıtır kadayıf ve şerbetle sıcak peynirli tatlı."
+      },
+      "ingredients": {
+        "de": "Kadayif, Käse, Sirup, Pistazien",
+        "en": "Kadayif, cheese, syrup, pistachios",
+        "fr": "Kadayif, fromage, sirop, pistaches",
+        "it": "Kadayif, formaggio, sciroppo, pistacchi",
+        "tr": "Kadayıf, peynir, şerbet, fıstık"
+      },
+      "allergens": {
+        "de": "Gluten, Milch, Nüsse",
+        "en": "Gluten, milk, nuts",
+        "fr": "Gluten, lait, fruits à coque",
+        "it": "Glutine, latte, frutta a guscio",
+        "tr": "Gluten, süt, kuruyemiş"
+      }
+    },
+    {
+      "id": 24,
+      "category": "desserts",
+      "image": "assets/images/dessert-sutlac.svg",
+      "price": 4.0,
+      "popular": false,
+      "name": {
+        "de": "Sütlaç",
+        "en": "Rice Pudding",
+        "fr": "Riz au Lait",
+        "it": "Budino di Riso",
+        "tr": "Sütlaç"
+      },
+      "description": {
+        "de": "Cremiger türkischer Milchreis, im Ofen gebacken.",
+        "en": "Creamy Turkish rice pudding, oven-baked.",
+        "fr": "Riz au lait turc crémeux, cuit au four.",
+        "it": "Cremoso budino di riso turco, cotto al forno.",
+        "tr": "Fırında pişmiş kremalı sütlaç."
+      },
+      "ingredients": {
+        "de": "Reis, Milch, Zucker",
+        "en": "Rice, milk, sugar",
+        "fr": "Riz, lait, sucre",
+        "it": "Riso, latte, zucchero",
+        "tr": "Pirinç, süt, şeker"
+      },
+      "allergens": {
+        "de": "Milch",
+        "en": "Milk",
+        "fr": "Lait",
+        "it": "Latte",
+        "tr": "Süt"
+      }
+    }
+  ]
+}

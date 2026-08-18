@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="Frisch zubereitet">
+  <rect width="1200" height="900" fill="#F9E8DC"/>
+  <g opacity="0.5">
+    <circle cx="216.0" cy="198.0" r="450.0" fill="#F47C48" opacity="0.10"/>
+    <circle cx="1020.0" cy="738.0" r="378.0" fill="#F47C48" opacity="0.14"/>
+  </g>
+  <text x="50%" y="52%" font-family="Georgia, serif" font-size="81" fill="#111111" fill-opacity="0.55" text-anchor="middle" dominant-baseline="middle">DÖNER BOSS</text>
+  <text x="50%" y="60%" font-family="Arial, sans-serif" font-size="28" letter-spacing="4" fill="#111111" fill-opacity="0.4" text-anchor="middle" dominant-baseline="middle">FRISCH ZUBEREITET</text>
+</svg>

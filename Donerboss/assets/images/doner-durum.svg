@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="doner-durum">
+  <defs>
+    <clipPath id="clip"><rect width="800" height="800" /></clipPath>
+  </defs>
+  <rect width="800" height="800" fill="#FDEDE5"/>
+  <circle cx="400.0" cy="368.0" r="272.0" fill="none" stroke="#F47C48" stroke-opacity="0.16" stroke-width="2"/>
+  <circle cx="400.0" cy="368.0" r="192.0" fill="none" stroke="#F47C48" stroke-opacity="0.22" stroke-width="2"/>
+  <text x="50%" y="49%" font-family="Arial, sans-serif" font-size="208" text-anchor="middle" dominant-baseline="middle">🌯</text>
+</svg>
